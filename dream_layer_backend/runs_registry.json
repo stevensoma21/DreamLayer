@@ -1,0 +1,558 @@
+{
+  "run_000001": {
+    "run_id": "run_000001",
+    "prompt_id": "652a7dd3-b33f-454f-8cd8-68a90071c5e6",
+    "timestamp": 1754710832.3454661,
+    "config": {
+      "model": "sd_xl_refiner_1.0.safetensors",
+      "vae": null,
+      "loras": [],
+      "controlnets": [],
+      "prompt": "elegant Victorian lady in elaborate dress, soft portrait lighting",
+      "negative_prompt": "",
+      "seed": 1330278673,
+      "sampler": "euler",
+      "steps": 20,
+      "cfg": 7.0,
+      "workflow": {
+        "prompt": {
+          "3": {
+            "class_type": "KSampler",
+            "inputs": {
+              "cfg": 7.0,
+              "denoise": 1.0,
+              "latent_image": [
+                "5",
+                0
+              ],
+              "model": [
+                "4",
+                0
+              ],
+              "negative": [
+                "7",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "seed": 1330278673,
+              "steps": 20
+            }
+          },
+          "4": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+            }
+          },
+          "5": {
+            "class_type": "EmptyLatentImage",
+            "inputs": {
+              "batch_size": 4,
+              "height": 512,
+              "width": 512
+            }
+          },
+          "6": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": "elegant Victorian lady in elaborate dress, soft portrait lighting"
+            }
+          },
+          "7": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": ""
+            }
+          },
+          "8": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "vae": [
+                "4",
+                2
+              ]
+            }
+          },
+          "9": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "filename_prefix": "DreamLayer",
+              "images": [
+                "8",
+                0
+              ]
+            }
+          }
+        },
+        "extra_data": {}
+      },
+      "version": "1.0.0"
+    },
+    "outputs": {
+      "images": [
+        {
+          "filename": "DreamLayer_00013_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00013_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00014_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00014_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00015_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00015_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00016_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00016_.png",
+          "type": "output",
+          "subfolder": ""
+        }
+      ]
+    },
+    "meta": {
+      "batch_size": 4,
+      "iterations": 1
+    }
+  },
+  "run_000002": {
+    "run_id": "run_000002",
+    "prompt_id": "a89653a0-8302-44ba-979f-74a55e079e4a",
+    "timestamp": 1754711138.814295,
+    "config": {
+      "model": "sd_xl_refiner_1.0.safetensors",
+      "vae": null,
+      "loras": [],
+      "controlnets": [],
+      "prompt": "vintage lighthouse on rocky coast, maritime safety, storm approaching",
+      "negative_prompt": "",
+      "seed": 1173736287,
+      "sampler": "euler",
+      "steps": 20,
+      "cfg": 7.0,
+      "workflow": {
+        "prompt": {
+          "3": {
+            "class_type": "KSampler",
+            "inputs": {
+              "cfg": 7.0,
+              "denoise": 1.0,
+              "latent_image": [
+                "5",
+                0
+              ],
+              "model": [
+                "4",
+                0
+              ],
+              "negative": [
+                "7",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "seed": 1173736287,
+              "steps": 20
+            }
+          },
+          "4": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+            }
+          },
+          "5": {
+            "class_type": "EmptyLatentImage",
+            "inputs": {
+              "batch_size": 4,
+              "height": 512,
+              "width": 512
+            }
+          },
+          "6": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": "vintage lighthouse on rocky coast, maritime safety, storm approaching"
+            }
+          },
+          "7": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": ""
+            }
+          },
+          "8": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "vae": [
+                "4",
+                2
+              ]
+            }
+          },
+          "9": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "filename_prefix": "DreamLayer",
+              "images": [
+                "8",
+                0
+              ]
+            }
+          }
+        },
+        "extra_data": {}
+      },
+      "version": "1.0.0"
+    },
+    "outputs": {
+      "images": [
+        {
+          "filename": "DreamLayer_00017_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00017_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00018_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00018_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00019_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00019_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00020_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00020_.png",
+          "type": "output",
+          "subfolder": ""
+        }
+      ]
+    },
+    "meta": {
+      "batch_size": 4,
+      "iterations": 1
+    }
+  },
+  "run_000003": {
+    "run_id": "run_000003",
+    "prompt_id": "0139636d-47b8-4ccc-a779-e4a5ccaedda2",
+    "timestamp": 1754711535.133466,
+    "config": {
+      "model": "sd_xl_refiner_1.0.safetensors",
+      "vae": null,
+      "loras": [],
+      "controlnets": [],
+      "prompt": "elegant Victorian lady in 2 piece bikini\n",
+      "negative_prompt": "",
+      "seed": 4193487740,
+      "sampler": "euler",
+      "steps": 20,
+      "cfg": 7.0,
+      "workflow": {
+        "prompt": {
+          "3": {
+            "class_type": "KSampler",
+            "inputs": {
+              "cfg": 7.0,
+              "denoise": 1.0,
+              "latent_image": [
+                "5",
+                0
+              ],
+              "model": [
+                "4",
+                0
+              ],
+              "negative": [
+                "7",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "seed": 4193487740,
+              "steps": 20
+            }
+          },
+          "4": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+            }
+          },
+          "5": {
+            "class_type": "EmptyLatentImage",
+            "inputs": {
+              "batch_size": 4,
+              "height": 512,
+              "width": 512
+            }
+          },
+          "6": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": "elegant Victorian lady in 2 piece bikini\n"
+            }
+          },
+          "7": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": ""
+            }
+          },
+          "8": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "vae": [
+                "4",
+                2
+              ]
+            }
+          },
+          "9": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "filename_prefix": "DreamLayer",
+              "images": [
+                "8",
+                0
+              ]
+            }
+          }
+        },
+        "extra_data": {}
+      },
+      "version": "1.0.0"
+    },
+    "outputs": {
+      "images": [
+        {
+          "filename": "DreamLayer_00021_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00021_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00022_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00022_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00023_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00023_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00024_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00024_.png",
+          "type": "output",
+          "subfolder": ""
+        }
+      ]
+    },
+    "meta": {
+      "batch_size": 4,
+      "iterations": 1
+    }
+  },
+  "run_000004": {
+    "run_id": "run_000004",
+    "prompt_id": "cd583b8a-aba0-4210-b86f-f5fcef0f24c1",
+    "timestamp": 1754711833.8287501,
+    "config": {
+      "model": "sd_xl_refiner_1.0.safetensors",
+      "vae": null,
+      "loras": [],
+      "controlnets": [],
+      "prompt": "Donald trump with dicks for hair ",
+      "negative_prompt": "",
+      "seed": 1251927317,
+      "sampler": "euler",
+      "steps": 20,
+      "cfg": 7.0,
+      "workflow": {
+        "prompt": {
+          "3": {
+            "class_type": "KSampler",
+            "inputs": {
+              "cfg": 7.0,
+              "denoise": 1.0,
+              "latent_image": [
+                "5",
+                0
+              ],
+              "model": [
+                "4",
+                0
+              ],
+              "negative": [
+                "7",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "seed": 1251927317,
+              "steps": 20
+            }
+          },
+          "4": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+            }
+          },
+          "5": {
+            "class_type": "EmptyLatentImage",
+            "inputs": {
+              "batch_size": 4,
+              "height": 512,
+              "width": 512
+            }
+          },
+          "6": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": "Donald trump with dicks for hair "
+            }
+          },
+          "7": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "4",
+                1
+              ],
+              "text": ""
+            }
+          },
+          "8": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "vae": [
+                "4",
+                2
+              ]
+            }
+          },
+          "9": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "filename_prefix": "DreamLayer",
+              "images": [
+                "8",
+                0
+              ]
+            }
+          }
+        },
+        "extra_data": {}
+      },
+      "version": "1.0.0"
+    },
+    "outputs": {
+      "images": [
+        {
+          "filename": "DreamLayer_00025_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00025_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00026_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00026_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00027_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00027_.png",
+          "type": "output",
+          "subfolder": ""
+        },
+        {
+          "filename": "DreamLayer_00028_.png",
+          "url": "http://localhost:5001/api/images/DreamLayer_00028_.png",
+          "type": "output",
+          "subfolder": ""
+        }
+      ]
+    },
+    "meta": {
+      "batch_size": 4,
+      "iterations": 1
+    }
+  }
+}
